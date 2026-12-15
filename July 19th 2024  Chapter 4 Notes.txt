@@ -1,0 +1,72 @@
+FTP Service (port 21) enumeration using nmap scripts
+========================================================================
+
+sudo nmap certifiedhacker.com -T4
+
+locate *.nse |grep ftp
+
+sudo nmap -p21 --script ftp-anon.nse,ftp-syst.nse certifiedhacker.com
+
+sudo nmap -p21 --script ftp-anon.nse,ftp-syst.nse metasploitableosip
+
+SSH Service (port 22) enumeration using nmap scripts
+========================================================================
+
+locate *.nse |grep ssh
+
+sudo nmap -p22 --script ssh-*.nse,ssh2-enum-algos.nse,sshv1.nse -T4 certifiedhacker.com
+
+
+MySQL service enumeration using nmap scripts
+=============================================================================
+
+locate *.nse |grep MySQL
+
+ sudo nmap -p3306 --script mysql-variables.nse,mysql-users.nse,mysql-query.nse,mysql-info.nse,mysql-enum.nse,mysql-empty-password.nse,mysql-dump-hashes.nse,mysql-databases.nse certifiedhacker.com -T4 -o mysqlenum.txt
+
+sudo nmap -p3306 --script mysql-*.nse targetip
+
+
+all ports enumeration using nmap default script
+=========================================================
+
+sudo nmap -sS -sC targetip
+
+Types of Password attacks:
+1. Online attacks
+2. Offline attacks
+
+
+Types of online password attacks:
+1. Dictionary
+2. Bruteforce
+3. Hybrid
+4. Syllable
+
+Types of Offline password attacks:
+1. rainbow table 
+2. Rubber Hose attack
+
+
+Practical 1:
+ftp service ( port 21) password cracking using hydra
+============================================================
+hydra -L username.txt -P password.txt ftp://targetip
+
+Practical 2:
+MySQL service (port 3306) service password cracking using hydra
+====================================================================
+hydra -L username.txt -P password.txt MySQL://targetip
+
+MySQL service (port 3306) service password cracking using medusa
+============================================================================
+medusa -U username.txt -P password.txt -M mysql -t 4 -v 4 -h targetip
+
+Practical 3:
+ssh service ( port 22) password cracking using medusa
+===============================================================================
+medusa -U username.txt -P password.txt -M ssh -t 3 -h metasploitableosip
+
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+
+Note: website for downloading ready made wordlist: weakpass.com

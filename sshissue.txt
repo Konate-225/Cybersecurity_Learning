@@ -1,0 +1,4 @@
+you can create a file named config in folder .ssh, and then add this key inside config file:
+
+
+    HostKeyAlgorithms=+ssh-rsa
