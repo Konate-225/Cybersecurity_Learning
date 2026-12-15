@@ -1,0 +1,12 @@
+creating readymade phishing pages using zphisher
+
+
+visit https://github.com/htr-tech/zphisher from firefox browser
+
+terminal:
+git clone https://github.com/htr-tech/zphisher.git
+cd zphisher
+sudo bash zphisher.sh
+Select an option : 2
+Select an option : 1
+Select a port forwarding service : 2 

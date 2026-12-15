@@ -1,0 +1,15 @@
+Practical 1:
+Steps to create phishing page in Lan level using SEToolkit
+
+options in SETOOLKIT:
+
+sudo setoolkit
+1
+2
+3
+2
+IP address for the POST back in Harvester/Tabnabbing [192.168.0.178]: (hit enter)
+
+then enter the website which you want to clone
+
+

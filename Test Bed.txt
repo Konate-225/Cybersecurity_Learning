@@ -1,0 +1,13 @@
+
+
+Malware analysis test bed:
+==============================================
+1. install guest windows os in virtual machine
+2. install process monitoring tools like process explorer
+3. install registry monitoring tools like regshot, regmon
+4. install network monitoring tools like wireshark , capsa packet analyzer
+5. install port monitoring tools like currports, tcpview
+6. install disassembler software like IDA Pro
+7. install debugger softwares like gdb, windbg, immunity debugger, ollydbg
+8. install restore creation software like deep freeze
+
