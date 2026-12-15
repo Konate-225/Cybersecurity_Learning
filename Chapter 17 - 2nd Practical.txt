@@ -1,0 +1,6 @@
+Practical 2:
+GPS location tracking using mapeye
+
+open terminal and type:
+git clone https://github.com/bhikandeshmukh/MapEye.git
+sudo python3 mapeye.py

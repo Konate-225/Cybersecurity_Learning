@@ -1,0 +1,6 @@
+<script>
+function a(){
+a= window.open("http://192.168.0.185/index2.html", "iframe", "");
+}
+</script>
+<a href="https://www.google.com" onclick="t=setTimeout('a()', 2000);" target="iframe"><h1>The site https://www.google.com has moved, click here to go to the new location.</h1></a>

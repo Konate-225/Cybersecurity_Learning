@@ -1,0 +1,6 @@
+Practical 3:
+Front camera hacking using camphish
+
+open terminal and type:
+git clone https://github.com/techchipnet/CamPhish.git
+cd CamPhish
