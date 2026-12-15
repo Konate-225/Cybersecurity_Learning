@@ -1,0 +1,22 @@
+Practical 1:
+Footprinting webserver hosted on webports using nmap
+
+
+sudo nmap -p80,81,443,8080,8180 -sS -sV targetip/domain
+
+Practical 2:
+Foot printing webserver software using whatweb
+
+whatweb -v http://metasploitableosip
+
+whatweb -v https://www.hackerschool.in
+
+Practical 3:
+Footprinting directories of a webserver using dirb
+
+dirb http://metasploitableosip > port80.txt
+
+dirb http://metasploitableosip:8180 > port8180.txt
+
+
+

