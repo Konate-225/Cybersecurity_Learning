@@ -1,0 +1,35 @@
+00:19:20	subhani shaik:	Yes
+00:22:26	Prateeksha Hugar:	sir can't we install it from virtual box? because its taking me directly yo vm ware workstation
+00:22:50	Prateeksha Hugar:	no option to select virtual box
+00:23:42	Prateeksha Hugar:	ill check sir
+00:53:16	Prateeksha Hugar:	mitm
+00:53:49	Prateeksha Hugar:	no ssl certificate
+00:55:25	Prateeksha Hugar:	ssl
+01:05:02	subhani shaik:	Session hijacking
+01:05:05	Prateeksha Hugar:	session hijacking
+01:05:19	Prateeksha Hugar:	session sniffing
+01:05:32	subhani shaik:	Session ids
+01:05:48	subhani shaik:	local
+01:06:49	subhani shaik:	Http
+01:07:02	subhani shaik:	Https
+01:07:04	Mohammed Misbahuddin:	https
+01:07:08	Prateeksha Hugar:	https
+01:09:16	Prateeksha Hugar:	usernames
+01:18:35	subhani shaik:	RAT
+01:18:57	Prateeksha Hugar:	upload executable filles?
+01:19:21	subhani shaik:	Full access
+01:19:48	Prateeksha Hugar:	no antivirus
+01:19:52	subhani shaik:	If block antivirus
+01:19:55	Mohammed Misbahuddin:	if there is no antivirus
+01:22:19	Prateeksha Hugar:	though unsafe he still kept it
+01:22:51	Mohammed Misbahuddin:	because it was sent by genuine member
+01:23:02	Sai Vignesh:	social engineering
+01:24:42	Prateeksha Hugar:	path traversal
+01:24:43	subhani shaik:	Directory traversal
+01:25:19	subhani shaik:	SQL
+01:26:20	subhani shaik:	We need to check the open ports
+01:36:55	Mohammed Misbahuddin:	1
+01:36:59	subhani shaik:	1
+01:37:13	HS Trainer:	break for 11 minutes
+02:03:50	HS Trainer:	https://sourceforge.net/projects/valhalahoneypot/files/valhalahoneypot/valhala180/
+02:05:51	Mohammed Misbahuddin:	yes

@@ -1,0 +1,31 @@
+To allow traffic on localhost:
+sudo iptables -A INPUT -i lo -j ACCEPT
+
+how to block icmp traffic:
+sudo iptables -A INPUT -p icmp --icmp-type echo-request -j DROP
+
+how to block traffic for particular port services:
+sudo iptables -A INPUT -p tcp --dport 22 -j DROP
+sudo iptables -A INPUT -p tcp --dport 80 -j DROP
+sudo iptables -A INPUT -p tcp --dport 443 -j DROP
+
+how to block traffic for particular ip address:
+sudo iptables -A INPUT -s 192.168.1.3 -j DROP
+
+how to block traffic for range of ip address:
+sudo iptables -A INPUT -m iprange --src-range 192.168.1.100-192.168.1.200 -j DROP
+
+If you want to remove all rules and start with a clean slate:
+sudo iptables -F
+
+To see the list of rules we have assigned:
+sudo iptables -L --line-numbers
+
+To delete particular chain:
+sudo iptables -D INPUT
+
+
+For more details on iptables:
+Please refer https://www.hostinger.in/tutorials/iptables-tutorial
+
+
